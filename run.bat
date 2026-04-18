@@ -1,0 +1,3 @@
+@echo off
+echo Starting the Random Password Generator server...
+node server.js

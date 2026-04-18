@@ -1,0 +1,45 @@
+Project Name: Random Password Generator
+====================================
+
+Description:
+A web application that generates strong, customizable random passwords with a modern, feature-rich user interface. This project was built to be easily shared and run by a friend on a new device.
+
+Features:
+---------
+- Customizable Password Length: User can select a password length from 4 to 32 characters using an interactive slider.
+- Granular Character Control: Sliders allow the user to specify the exact number of uppercase letters, numbers, and symbols to include in the password.
+- Real-time Validation: The interface prevents generating a password if the sum of specified character counts exceeds the total password length.
+- Multiple Color Themes: A dropdown menu allows users to choose between three themes: Dark, Light, and a special Pink theme.
+- Persistent Theme: The user's theme selection is saved in the browser and automatically applied on their next visit.
+- Password History: The 10 most recently generated passwords are saved and displayed. This history is also persistent across sessions.
+- Easy Copying: "Copy to clipboard" functionality is available for both the main generated password and each password in the history list.
+- Attribution: Includes a "Design by Sakshi and Team" credit below the main title.
+- Modern, Responsive UI: The interface is designed to be clean, modern, and easy to use.
+
+Technologies Used:
+------------------
+- Frontend: HTML5, CSS3, modern JavaScript (ES6+)
+- Backend: Node.js with the Express.js framework for serving files and handling API requests.
+
+File Structure:
+---------------
+- random_password_generator/
+  - public/: Contains all frontend files.
+    - index.html: The main HTML file for the website's structure.
+    - style.css: The stylesheet that contains all styling rules, including the Dark, Light, and Pink themes.
+    - script.js: The JavaScript file that handles all frontend logic, interactivity, validation, and theme switching.
+  - server.js: The backend Node.js Express server that handles the password generation logic via an API endpoint.
+  - package.json: Lists the project's dependencies (Express.js).
+  - install_dependencies.bat: A batch script designed to make setup easy. It checks if Node.js is installed, installs it if not, and then installs the necessary project packages via npm.
+  - run.bat: A simple batch script to start the web server.
+  - All details of project.txt: This file.
+
+How to Run the Project:
+-----------------------
+1. Compress the `random_password_generator` folder into a `.zip` file.
+2. Share the `.zip` file with your friend.
+3. Your friend should extract the contents of the `.zip` file.
+4. Navigate into the `random_password_generator` folder.
+5. Double-click `install_dependencies.bat`. This will handle the setup. It may need to be run as an administrator, and the terminal may need to be restarted if Node.js is installed for the first time.
+6. Once setup is complete, double-click `run.bat` to start the server.
+7. Open a web browser and go to http://localhost:3000 to use the application.
